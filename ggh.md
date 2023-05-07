@@ -1,46 +1,46 @@
 <html>
 <head>
-	<title>gg</title>
+	<title>Планеты солнечной системы.</title>
 	<style>
 body {
-     background:blue;
-     color: black;
+     background:#000000;
+     color: #FFFFFF;
      font-family: Arial, sans-serif;
      font-size: 14px;
 }
 
 #header {
-     background: yellow;
+     background: #8A2BE2;
      width: 100%;
      height: 55px;
 }
  
-#container {
-     background: red;
+#left {
+     background: #1E90FF;
      margin: auto auto;
      text-align: center;
-     width: 80%;
-     height: 400px;
+     width: 85%;
+     height: 650px;
 }
  
-#navigation {
-     background: orange;
+#right  {
+     background: #00FFFF;
      width: 100%;
      height: 25px;
 }
  
-#sidebar {
-     background: purple;
+#container {
+     background: #9370DB;
      float: left;
      width: 20%;
-     height: 280px;
+     height: 500px;
 }
 
-#content {
-     background: grey;
+#information {
+     background: #708090;
      float: right;
      width: 80%;
-     height: 280px;
+     height: 500px;
 }
  
 #clear {
@@ -48,26 +48,26 @@ body {
 }
  
 #footer {
-    background: green;
+    background: #6A5ACD;
 	width: 100%;
 	height: 40px;
 }
 </style>
 <body>
-	<div id="container">
+	<div id="left">
 	<div id="header">
 	<h2>Планеты солнечной системы</h2>
 	</div>
 		 
-	<div id="navigation">
+	<div id="right">
 	<h2>Информация</h2>
 	</div>
 		 
-	<div id="sidebar">
+	<div id="container">
 	<h2></h2>
 	</div>
 		 
-	<div id="content">
+	<div id="information">
 	<h2></h2>
 	</div>
 		 
